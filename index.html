@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menyingkap Sejarah Baiat Aqabah 1 | SKI Kelas XI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigasi Atas -->
+  <header class="topbar" id="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">SKI • Kelas XI MA</span>
+        <span class="brand-title">Baiat Aqabah 1</span>
+      </div>
+      <nav class="nav-steps" aria-label="Navigasi Pembelajaran">
+        <button class="nav-btn active" data-target="sec-home">Beranda</button>
+        <button class="nav-btn" data-target="sec-apersepsi">Apersepsi</button>
+        <button class="nav-btn" data-target="sec-materi">Materi</button>
+        <button class="nav-btn" data-target="sec-aktivitas">Aktivitas</button>
+        <button class="nav-btn" data-target="sec-evaluasi">Evaluasi</button>
+        <button class="nav-btn" data-target="sec-refleksi">Refleksi</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- A. HALAMAN PEMBUKA -->
+    <section id="sec-home" class="page-section active">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="pill-tag">Sejarah Kebudayaan Islam • Madrasah Aliyah Kelas XI</div>
+          <h1 class="hero-title">
+            MENYINGKAP SEJARAH <span class="gold-text">BAIAT AQABAH 1</span>:
+            AWAL MULA PERJANJIAN PENTING DALAM SEJARAH ISLAM
+          </h1>
+          <p class="hero-subtitle">
+            Jelajahi titik balik dakwah Rasulullah saw. di bukit Aqabah yang membuka jalan persaudaraan antara Makkah dan Yatsrib (Madinah).
+          </p>
+
+          <div class="cp-card">
+            <div class="cp-header">
+              <strong>Capaian Pembelajaran (CP):</strong> Peserta didik memahami hasil Baiat Aqabah 1.
+            </div>
+            <ul class="tp-list">
+              <li>Menjelaskan latar belakang terjadinya Baiat Aqabah 1.</li>
+              <li>Mengidentifikasi tokoh-tokoh yang terlibat dalam Baiat Aqabah 1.</li>
+              <li>Menguraikan isi ikrar dan hasil Baiat Aqabah 1.</li>
+              <li>Menganalisis pengaruh Baiat Aqabah 1 terhadap perkembangan dakwah Islam.</li>
+            </ul>
+          </div>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-lg" onclick="goToSection('sec-apersepsi')">
+              Mulai Belajar →
+            </button>
+            <a id="btn-google-docs" href="https://docs.google.com/document/d/GANTI_DENGAN_ID_GOOGLE_DOCS_ANDA/edit" target="_blank" rel="noopener" class="btn btn-outline">
+              📄 Buka Materi Lengkap (Docs)
+            </a>
+            <button class="btn btn-ghost" onclick="window.print()">
+              🖨️ Cetak Ringkasan
+            </button>
+          </div>
+        </div>
+
+        <!-- Ilustrasi SVG Suasana Makkah & Yatsrib -->
+        <div class="hero-visual">
+          <div class="illustration-frame">
+            <svg viewBox="0 0 520 400" class="history-svg" role="img" aria-label="Ilustrasi Makkah dan Madinah">
+              <defs>
+                <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#0f3d2e" />
+                  <stop offset="65%" stop-color="#1f634b" />
+                  <stop offset="100%" stop-color="#d4af37" />
+                </linearGradient>
+                <linearGradient id="sandGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#e6cfa3" />
+                  <stop offset="100%" stop-color="#c9a66b" />
+                </linearGradient>
+              </defs>
+              <!-- Langit & Bintang -->
+              <rect width="520" height="400" rx="20" fill="url(#skyGrad)" />
+              <circle cx="420" cy="70" r="24" fill="#fdf6e3" opacity="0.9" />
+              <circle cx="430" cy="64" r="20" fill="#144a38" />
+              <circle cx="95" cy="55" r="2.5" fill="#fff" />
+              <circle cx="160" cy="90" r="2" fill="#fff" />
+              <circle cx="290" cy="48" r="2.5" fill="#fff" />
+              <circle cx="345" cy="105" r="2" fill="#fff" />
+
+              <!-- Siluet Bukit Aqabah -->
+              <path d="M0,265 Q120,175 250,245 T520,220 L520,400 L0,400 Z" fill="#133a2c" />
+              <path d="M0,295 Q180,235 330,285 T520,275 L520,400 L0,400 Z" fill="url(#sandGrad)" />
+
+              <!-- Siluet Makkah (Kiri) -->
+              <g transform="translate(55, 195)">
+                <rect x="20" y="25" width="42" height="42" fill="#1c1917" stroke="#d4af37" stroke-width="1.5" />
+                <line x1="20" y1="36" x2="62" y2="36" stroke="#d4af37" stroke-width="2" />
+                <text x="41" y="84" text-anchor="middle" fill="#fdf6e3" font-size="12" font-weight="bold">MAKKAH</text>
+              </g>
+
+              <!-- Jalur Cahaya Dakwah -->
+              <path d="M125,245 C200,195 310,195 395,235" fill="none" stroke="#f3d266" stroke-width="3" stroke-dasharray="8 6" />
+              <circle cx="260" cy="210" r="16" fill="#d4af37" />
+              <text x="260" y="214" text-anchor="middle" fill="#0f3d2e" font-size="10" font-weight="bold">AQABAH</text>
+
+              <!-- Siluet Yatsrib / Madinah (Kanan) -->
+              <g transform="translate(375, 180)">
+                <path d="M25,55 Q50,20 75,55 Z" fill="#d4af37" />
+                <rect x="20" y="55" width="60" height="28" fill="#fdf6e3" />
+                <!-- Pohon Kurma -->
+                <line x1="92" y1="83" x2="92" y2="48" stroke="#5c3a21" stroke-width="4" />
+                <path d="M92,48 Q75,38 70,50 M92,48 Q110,38 114,50 M92,48 Q80,30 92,32 M92,48 Q104,30 92,32" stroke="#1b5e20" stroke-width="3" fill="none" />
+                <text x="55" y="100" text-anchor="middle" fill="#0f3d2e" font-size="12" font-weight="bold">YATSRIB</text>
+              </g>
+            </svg>
+            <p class="caption-text">Ilustrasi hubungan dakwah antara Makkah, Bukit Aqabah (Mina), dan Yatsrib.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- B. HALAMAN APERSEPSI -->
+    <section id="sec-apersepsi" class="page-section">
+      <div class="container narrow-container">
+        <div class="section-header">
+          <span class="step-badge">Tahap 1 • Pemantik Berpikir</span>
+          <h2>Apersepsi Sejarah</h2>
+          <p>Sebelum masuk ke inti peristiwa, mari analisis situasi sosial-keagamaan di Jazirah Arab saat itu.</p>
+        </div>
+
+        <div class="card apersepsi-card">
+          <div class="question-box">
+            <span class="q-icon">💡</span>
+            <h3>Pertanyaan Pemantik:</h3>
+            <p class="prompt-question">
+              "Mengapa penduduk Yatsrib bersedia menerima dakwah Rasulullah saw. ketika sebagian penduduk Makkah justru menentangnya?"
+            </p>
+          </div>
+
+          <div class="apersepsi-options">
+            <p class="instruction-label">Pilih alasan yang menurutmu paling memengaruhi sikap penduduk Yatsrib:</p>
+            <button class="choice-card" onclick="handleApersepsi('faktor_yahudi')">
+              <strong>A. Informasi dari Kaum Yahudi Yatsrib</strong>
+              <span>Penduduk Yatsrib sering mendengar ahli kitab Yahudi membicarakan akan datangnya seorang Nabi akhir zaman.</span>
+            </button>
+            <button class="choice-card" onclick="handleApersepsi('konflik_suku')">
+              <strong>B. Kebutuhan Pemimpin Pemersatu Konflik</strong>
+              <span>Suku Aus dan Khazraj lelah berperang saudara (Perang Bu'ats) dan mendambakan sosok penengah yang adil.</span>
+            </button>
+            <button class="choice-card" onclick="handleApersepsi('ekonomi')">
+              <strong>C. Mencari Keuntungan Dagang Semata</strong>
+              <span>Penduduk Yatsrib ingin menguasai jalur perdagangan Quraisy di Makkah melalui perjanjian politik.</span>
+            </button>
+          </div>
+
+          <div id="apersepsi-feedback" class="feedback-panel hidden"></div>
+        </div>
+
+        <div class="section-footer">
+          <button class="btn btn-outline" onclick="goToSection('sec-home')">← Kembali</button>
+          <button class="btn btn-primary" onclick="goToSection('sec-materi')">Lanjut ke Materi →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. HALAMAN MATERI INTERAKTIF -->
+    <section id="sec-materi" class="page-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="step-badge">Tahap 2 • Eksplorasi Konsep</span>
+          <h2>Materi Interaktif Baiat Aqabah 1</h2>
+          <p>Klik setiap tab materi di bawah ini untuk mempelajari kronologi, peta lokasi, dan infografis perjanjian.</p>
+        </div>
+
+        <!-- Tab Navigasi Materi -->
+        <div class="materi-tabs" role="tablist">
+          <button class="tab-btn active" data-tab="tab-1">1. Latar Belakang</button>
+          <button class="tab-btn" data-tab="tab-2">2. Pertemuan di Aqabah</button>
+          <button class="tab-btn" data-tab="tab-3">3. Tokoh yang Terlibat</button>
+          <button class="tab-btn" data-tab="tab-4">4. Isi Ikrar Baiat</button>
+          <button class="tab-btn" data-tab="tab-5">5. Hasil & Dampak</button>
+        </div>
+
+        <!-- TAB 1: Latar Belakang & Timeline Interaktif -->
+        <div id="tab-1" class="tab-content active">
+          <div class="card">
+            <h3>1. Latar Belakang Terjadinya Baiat Aqabah 1</h3>
+            <p class="lead-text">
+              Setelah wafatnya Abu Thalib dan Khadijah r.a. pada tahun ke-10 kenabian (<em>'Amul Huzni</em>), tekanan kafir Quraisy di Makkah semakin berat. Rasulullah saw. mulai memperluas dakwah kepada kabilah-kabilah yang datang berhaji.
+            </p>
+
+            <h4 class="sub-heading">⏳ Timeline Perjalanan Menuju Baiat Aqabah 1 (Klik Tahun)</h4>
+            <div class="timeline-controls">
+              <button class="tl-node active" onclick="showTimeline(0, this)">619 M (Thn 10 Kenabian)</button>
+              <button class="tl-node" onclick="showTimeline(1, this)">620 M (Musim Haji Thn 11)</button>
+              <button class="tl-node" onclick="showTimeline(2, this)">621 M (Musim Haji Thn 12)</button>
+            </div>
+            <div id="timeline-display" class="timeline-box">
+              <!-- Diisi oleh JS -->
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: Pertemuan & Peta Interaktif -->
+        <div id="tab-2" class="tab-content">
+          <div class="card">
+            <h3>2. Pertemuan Rasulullah dengan Penduduk Yatsrib</h3>
+            <div class="map-layout">
+              <div class="map-visual">
+                <svg viewBox="0 0 460 320" class="map-svg" role="img" aria-label="Peta Makkah, Mina/Aqabah, dan Yatsrib">
+                  <rect width="460" height="320" rx="16" fill="#f7f1e1" stroke="#d4af37" stroke-width="2" />
+                  <!-- Laut Merah -->
+                  <path d="M0,0 L95,0 Q120,160 80,320 L0,320 Z" fill="#cde4e1" />
+                  <text x="38" y="165" fill="#2c6e68" font-size="11" transform="rotate(-82 38 165)" font-weight="bold">LAUT MERAH</text>
+
+                  <!-- Rute Perjalanan -->
+                  <path d="M185,65 C195,130 220,185 215,245" fill="none" stroke="#1b5e20" stroke-width="3" stroke-dasharray="6 4" />
+                  <path d="M215,245 L268,238" fill="none" stroke="#b8860b" stroke-width="3" />
+
+                  <!-- Titik Yatsrib -->
+                  <g class="map-pin" onclick="selectMapPoint('yatsrib')">
+                    <circle cx="185" cy="65" r="14" fill="#14532d" />
+                    <circle cx="185" cy="65" r="6" fill="#facc15" />
+                    <text x="206" y="70" fill="#14532d" font-weight="bold" font-size="13">Yatsrib (Madinah)</text>
+                  </g>
+
+                  <!-- Titik Makkah -->
+                  <g class="map-pin" onclick="selectMapPoint('makkah')">
+                    <circle cx="215" cy="245" r="14" fill="#14532d" />
+                    <circle cx="215" cy="245" r="6" fill="#facc15" />
+                    <text x="142" y="250" fill="#14532d" font-weight="bold" font-size="13">Makkah</text>
+                  </g>
+
+                  <!-- Titik Bukit Aqabah (Mina) -->
+                  <g class="map-pin" onclick="selectMapPoint('aqabah')">
+                    <circle cx="272" cy="238" r="16" fill="#b45309" />
+                    <circle cx="272" cy="238" r="6" fill="#fff" />
+                    <text x="294" y="242" fill="#92400e" font-weight="bold" font-size="13">Bukit Aqabah (Mina)</text>
+                  </g>
+                </svg>
+                <p class="hint-text">👆 Klik titik lokasi pada peta untuk melihat keterangan historisnya.</p>
+              </div>
+
+              <div id="map-detail-card" class="map-info-box">
+                <span class="badge-gold">Lokasi Utama Peristiwa</span>
+                <h4>Bukit Aqabah (Lembah Mina)</h4>
+                <p>
+                  Terletak di antara Mina dan Makkah (sekitar 3–4 km dari Masjidil Haram). Tempat ini dipilih karena tersembunyi di celah perbukitan sehingga pertemuan antara Rasulullah saw. dan 12 orang penduduk Yatsrib berlangsung aman dari pengawasan kaum Quraisy.
+                </p>
+                <div class="stat-mini">
+                  <strong>Jarak Yatsrib – Makkah:</strong> ± 450 km (10–12 hari perjalanan unta).
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: Tokoh-tokoh yang Terlibat -->
+        <div id="tab-3" class="tab-content">
+          <div class="card">
+            <h3>3. Tokoh-Tokoh yang Terlibat dalam Baiat Aqabah 1</h3>
+            <p class="lead-text">
+              Sebanyak <strong>12 orang penduduk Yatsrib</strong> hadir membaiat Rasulullah saw. pada tahun ke-12 kenabian (621 M). Mereka terdiri dari 10 orang suku Khazraj dan 2 orang suku Aus.
+            </p>
+            <div class="grid-3">
+              <div class="person-card">
+                <div class="person-tag">Suku Khazraj (10 Orang)</div>
+                <h4>As'ad bin Zurarah</h4>
+                <p>Salah satu pelopor dakwah pertama di Yatsrib yang mengajak kaumnya bertemu Rasulullah saw. dan memfasilitasi penyebaran Islam di Madinah.</p>
+              </div>
+              <div class="person-card">
+                <div class="person-tag">Suku Khazraj</div>
+                <h4>Ubadah bin Shamit</h4>
+                <p>Pemimpin kabilah Khazraj yang teguh memegang janji setia dan menjadi salah satu perawi utama isi teks Baiat Aqabah 1.</p>
+              </div>
+              <div class="person-card">
+                <div class="person-tag">Suku Aus (2 Orang)</div>
+                <h4>Abul Haitsam bin Taihan & Uwaim bin Sa'idah</h4>
+                <p>Dua perwakilan suku Aus yang menandai berakhirnya permusuhan lama dengan suku Khazraj di bawah naungan Islam.</p>
+              </div>
+              <div class="person-card highlight-card">
+                <div class="person-tag gold">Duta Islam Pertama</div>
+                <h4>Mush'ab bin Umair r.a.</h4>
+                <p>Utusan muda dari Makkah yang dikirim Rasulullah saw. setelah Baiat Aqabah 1 untuk mengajarkan Al-Qur'an dan syariat Islam di Yatsrib.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 4: Infografis Isi Ikrar Baiat Aqabah 1 -->
+        <div id="tab-4" class="tab-content">
+          <div class="card">
+            <h3>4. Infografis 6 Poin Isi Ikrar Baiat Aqabah 1</h3>
+            <p class="lead-text">
+              Baiat Aqabah 1 dikenal juga sebagai <strong>Bai'at an-Nisa'</strong> (Baiat Wanita), karena isinya berfokus pada pembinaan tauhid dan akhlak mulia tanpa kewajiban berperang.
+            </p>
+            <div class="infographic-grid">
+              <div class="info-item">
+                <span class="info-num">01</span>
+                <h4>Tidak Menyekutukan Allah</h4>
+                <p>Komitmen tauhid murni: tidak menyembah berhala atau menyekutukan Allah dengan sesuatu pun.</p>
+              </div>
+              <div class="info-item">
+                <span class="info-num">02</span>
+                <h4>Tidak Mencuri</h4>
+                <p>Menjaga kehormatan harta orang lain dan membangun kejujuran sosial.</p>
+              </div>
+              <div class="info-item">
+                <span class="info-num">03</span>
+                <h4>Tidak Berzina</h4>
+                <p>Menjaga kesucian diri, martabat keluarga, dan moralitas masyarakat.</p>
+              </div>
+              <div class="info-item">
+                <span class="info-num">04</span>
+                <h4>Tidak Membunuh Anak-Anak</h4>
+                <p>Menghapus tradisi jahiliah yang merendahkan nyawa dan hak hidup anak.</p>
+              </div>
+              <div class="info-item">
+                <span class="info-num">05</span>
+                <h4>Tidak Berbuat Dusta / Fitnah</h4>
+                <p>Menjauhi kebohongan yang dibuat-buat untuk mencemarkan nama baik sesama.</p>
+              </div>
+              <div class="info-item">
+                <span class="info-num">06</span>
+                <h4>Taat dalam Kebaikan</h4>
+                <p>Patuh kepada Rasulullah saw. dalam segala urusan kebajikan (<em>ma'ruf</em>).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 5: Hasil dan Dampak -->
+        <div id="tab-5" class="tab-content">
+          <div class="card">
+            <h3>5. Hasil dan Dampak Baiat Aqabah 1 bagi Perkembangan Islam</h3>
+            <div class="impact-list">
+              <div class="impact-card">
+                <div class="impact-icon">🕊️</div>
+                <div>
+                  <h4>1. Pengiriman Duta Dakwah Pertama (Mush'ab bin Umair)</h4>
+                  <p>Rasulullah saw. mengutus Mush'ab bin Umair bersama rombongan Yatsrib untuk membina keislaman penduduk dan membacakan Al-Qur'an.</p>
+                </div>
+              </div>
+              <div class="impact-card">
+                <div class="impact-icon">🤝</div>
+                <div>
+                  <h4>2. Perdamaian Suku Aus dan Khazraj</h4>
+                  <p>Permusuhan puluhan tahun antara suku Aus dan Khazraj mencair. Islam menyatukan mereka dalam ikatan persaudaraan iman.</p>
+                </div>
+              </div>
+              <div class="impact-card">
+                <div class="impact-icon">🕌</div>
+                <div>
+                  <h4>3. Terbentuknya Basis Masyarakat Muslim di Luar Makkah</h4>
+                  <p>Hampir seluruh rumah tangga di Yatsrib mulai mengenal Islam, termasuk tokoh penting seperti Sa'ad bin Mu'adz dan Usaid bin Hudhair.</p>
+                </div>
+              </div>
+              <div class="impact-card">
+                <div class="impact-icon">🧭</div>
+                <div>
+                  <h4>4. Fondasi Menuju Baiat Aqabah 2 dan Hijrah</h4>
+                  <p>Keberhasilan dakwah pasca-Baiat Aqabah 1 membuka jalan bagi Baiat Aqabah 2 (tahun berikutnya) dan peristiwa hijrah Rasulullah saw. ke Madinah.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-footer">
+          <button class="btn btn-outline" onclick="goToSection('sec-apersepsi')">← Apersepsi</button>
+          <button class="btn btn-primary" onclick="goToSection('sec-aktivitas')">Lanjut ke Aktivitas →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. AKTIVITAS PEMBELAJARAN INTERAKTIF -->
+    <section id="sec-aktivitas" class="page-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="step-badge">Tahap 3 • Latihan Interaktif</span>
+          <h2>Aktivitas Belajar Mandiri</h2>
+          <p>Uji pemahamanmu melalui tiga permainan edukatif berikut sebelum mengerjakan evaluasi akhir.</p>
+        </div>
+
+        <!-- AKTIVITAS 1: Drag & Drop / Tap to Match -->
+        <div class="card activity-block">
+          <div class="activity-head">
+            <h3>Aktivitas 1: Cocokkan Isi Baiat Aqabah 1 dengan Maknanya</h3>
+            <button class="btn btn-sm btn-outline" onclick="resetMatchGame()">Reset</button>
+          </div>
+          <p class="hint-text">Seret kartu pernyataan di kiri ke kotak makna yang sesuai di kanan (atau ketuk kartu lalu ketuk kotak tujuan di layar sentuh).</p>
+
+          <div class="match-container">
+            <div class="drag-source" id="drag-items"></div>
+            <div class="drop-targets" id="drop-zones"></div>
+          </div>
+          <div id="match-feedback" class="feedback-panel hidden"></div>
+        </div>
+
+        <!-- AKTIVITAS 2: Susun Urutan Peristiwa -->
+        <div class="card activity-block">
+          <div class="activity-head">
+            <h3>Aktivitas 2: Susun Kronologi Peristiwa</h3>
+            <button class="btn btn-sm btn-outline" onclick="resetOrderGame()">Acak Ulang</button>
+          </div>
+          <p class="hint-text">Urutkan rangkaian peristiwa dari yang paling awal (atas) hingga akhir (bawah) menggunakan tombol ▲ / ▼.</p>
+
+          <ul id="order-list" class="order-list"></ul>
+          <div class="activity-actions">
+            <button class="btn btn-primary" onclick="checkOrderGame()">Periksa Urutan</button>
+          </div>
+          <div id="order-feedback" class="feedback-panel hidden"></div>
+        </div>
+
+        <!-- AKTIVITAS 3: Benar atau Salah -->
+        <div class="card activity-block">
+          <div class="activity-head">
+            <h3>Aktivitas 3: Tantangan Benar atau Salah</h3>
+            <span id="tf-progress" class="badge-gold">Pernyataan 1 / 5</span>
+          </div>
+          <div id="tf-box" class="tf-box">
+            <p id="tf-statement" class="tf-statement"></p>
+            <div class="tf-buttons">
+              <button class="btn btn-success" onclick="answerTF(true)">✔️ BENAR</button>
+              <button class="btn btn-danger" onclick="answerTF(false)">✖️ SALAH</button>
+            </div>
+            <div id="tf-feedback" class="feedback-panel hidden"></div>
+            <button id="tf-next-btn" class="btn btn-outline hidden" onclick="nextTF()">Pernyataan Berikutnya →</button>
+          </div>
+        </div>
+
+        <div class="section-footer">
+          <button class="btn btn-outline" onclick="goToSection('sec-materi')">← Materi</button>
+          <button class="btn btn-primary" onclick="goToSection('sec-evaluasi')">Mulai Evaluasi Akhir →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. EVALUASI PEMBELAJARAN -->
+    <section id="sec-evaluasi" class="page-section">
+      <div class="container narrow-container">
+        <div class="section-header">
+          <span class="step-badge">Tahap 4 • Penilaian Pemahaman</span>
+          <h2>Evaluasi Akhir (10 Soal Pilihan Ganda)</h2>
+          <p>Isi identitas terlebih dahulu. Setiap jawaban langsung menampilkan pembahasan, dan hasil akhir otomatis tersimpan ke rekap guru.</p>
+        </div>
+
+        <!-- Form Identitas Peserta Didik -->
+        <div id="quiz-intro" class="card">
+          <h3>Data Peserta Didik</h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="student-name">Nama Lengkap</label>
+              <input type="text" id="student-name" placeholder="Contoh: Ahmad Fauzan" required />
+            </div>
+            <div class="form-group">
+              <label for="student-class">Kelas</label>
+              <input type="text" id="student-class" placeholder="Contoh: XI IPA 1 / XI Agama" required />
+            </div>
+          </div>
+          <button class="btn btn-primary btn-lg" onclick="startQuiz()">Mulai Mengerjakan Evaluasi</button>
+        </div>
+
+        <!-- Area Soal Kuis -->
+        <div id="quiz-area" class="card hidden">
+          <div class="quiz-topbar">
+            <span id="quiz-counter" class="badge-gold">Soal 1 dari 10</span>
+            <span id="quiz-live-score" class="score-pill">Skor Sementara: 0</span>
+          </div>
+          <h3 id="quiz-question" class="quiz-q-text"></h3>
+          <div id="quiz-options" class="quiz-options"></div>
+          <div id="quiz-explanation" class="feedback-panel hidden"></div>
+          <div class="quiz-nav">
+            <button id="quiz-next-btn" class="btn btn-primary hidden" onclick="nextQuizQuestion()">Soal Selanjutnya →</button>
+          </div>
+        </div>
+
+        <!-- Hasil Evaluasi & Pengiriman Otomatis ke Google Sheets -->
+        <div id="quiz-result" class="card result-card hidden">
+          <h3>Hasil Evaluasi Pembelajaran</h3>
+          <div class="score-circle">
+            <span id="final-score-num">0</span>
+            <small>/ 100</small>
+          </div>
+          <div id="final-category" class="category-badge">Kategori</div>
+          <p id="final-summary-text" class="result-desc"></p>
+
+          <div id="gsheet-status" class="sync-status">
+            ⏳ Mengirim hasil evaluasi ke Google Spreadsheet...
+          </div>
+
+          <div class="result-actions">
+            <button class="btn btn-outline" onclick="restartQuiz()">🔄 Ulangi Evaluasi</button>
+            <button class="btn btn-primary" onclick="goToSection('sec-refleksi')">Lanjut ke Refleksi →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. HALAMAN REFLEKSI -->
+    <section id="sec-refleksi" class="page-section">
+      <div class="container narrow-container">
+        <div class="section-header">
+          <span class="step-badge">Tahap 5 • Pemaknaan Nilai</span>
+          <h2>Refleksi Pembelajaran</h2>
+          <p>Hubungkan nilai-nilai sejarah Baiat Aqabah 1 dengan kehidupan bermasyarakat saat ini.</p>
+        </div>
+
+        <div class="card">
+          <div class="question-box">
+            <span class="q-icon">✍️</span>
+            <h3>Pertanyaan Reflektif:</h3>
+            <p class="prompt-question">
+              "Menurut pendapatmu, mengapa isi Baiat Aqabah 1 menjadi landasan penting bagi perkembangan masyarakat Islam?"
+            </p>
+          </div>
+
+          <div class="form-group">
+            <label for="reflection-input">Tuliskan pendapat dan analisis singkatmu:</label>
+            <textarea id="reflection-input" rows="5" placeholder="Tuliskan refleksimu di sini (minimal 2 kalimat)..."></textarea>
+          </div>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary" onclick="submitReflection()">Simpan & Kirim Refleksi</button>
+            <a href="https://docs.google.com/document/d/GANTI_DENGAN_ID_GOOGLE_DOCS_ANDA/edit" target="_blank" rel="noopener" class="btn btn-outline">
+              📄 Buka Materi Lengkap
+            </a>
+          </div>
+
+          <div id="reflection-feedback" class="feedback-panel hidden"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Media Pembelajaran Interaktif SKI Kelas XI Madrasah Aliyah • Materi Baiat Aqabah 1</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
